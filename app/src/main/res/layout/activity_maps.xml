@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!--
+        MapView est utilisé dans ce nouveau projet frais.
+        Il évite toute dépendance AppCompat/Fragment et rend le TP plus lisible.
+    -->
+    <com.google.android.gms.maps.MapView
+        android:id="@+id/mapView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <TextView
+        android:id="@+id/tvState"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="top"
+        android:layout_margin="12dp"
+        android:background="@drawable/info_box"
+        android:elevation="6dp"
+        android:padding="12dp"
+        android:text="Initialisation de la carte..."
+        android:textColor="@color/ink"
+        android:textSize="15sp" />
+</FrameLayout>

@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">Fresh Google Maps Location</string>
+    <string name="gps_message">Your GPS seems to be disabled, do you want to enable it?</string>
+    <string name="gps_yes">Yes</string>
+    <string name="gps_no">No</string>
+</resources>

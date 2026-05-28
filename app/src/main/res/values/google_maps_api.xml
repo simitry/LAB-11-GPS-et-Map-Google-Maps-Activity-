@@ -1,0 +1,12 @@
+<resources>
+    <!--
+        Nouvelle application, nouvelle ressource de clé.
+
+        Remplace cette valeur par ta vraie clé Google Maps Android:
+        Google Cloud Console -> APIs & Services -> Credentials -> API key.
+
+        Sans clé valide, l'application compile et se lance, mais Google peut afficher
+        une carte vide ou un message "For development purposes only".
+    -->
+    <string name="google_maps_key" translatable="false">YOUR_GOOGLE_MAPS_API_KEY_HERE</string>
+</resources>
